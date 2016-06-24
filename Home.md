@@ -2,5 +2,5 @@ Age of Steam is a WebGL simulation of steam engines. It will try to accurately m
 
 Age of Steam(AoS) is currently in alpha and is moving quickly towards a very basic playable release. It currently contains a simple track system containing a number of track segments. A train rolls on this track. Various experimental tracks are available though they can be set only through code currently. Tracks are made of straight and circular segments only.
 
-The simulation uses Euler Integration to move the train based on its speed and acceleration.
+The simulation uses Verlet Integration to move the train based on its speed and acceleration.
 
