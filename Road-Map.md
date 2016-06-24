@@ -29,3 +29,8 @@
     - Add stars & Milky Way at night - optional
     - Do a night journey
     - Add Sun in morning
+
+***
+
+### Version 0.2(Alpha)
+- Add track creation and editing
