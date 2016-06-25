@@ -1,0 +1,1 @@
+A Steam Engine model will be soon developed that will apply forces to the wheels. Till then the acceleration for the train is provided directly through controls. There are also 2 kinds of brakes to stop the train - the normal and the emergency brakes.
