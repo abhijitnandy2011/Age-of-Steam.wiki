@@ -3,7 +3,9 @@
 - Add more coaches to train   - upto 25 cars attached now, done
 - Add Railway class & a Train class
 - Control
-    - Add controls for starting and stopping train
+    - Game controls
+        - Add pausing of game - done
+    - Add controls for starting and stopping train - done
     - Engine backward force can be calculated using number of coaches - this is the inertia to overcome & based on static friction
     - Fwd impulse based on no. of locos & their pulling strength - rolling friction should act when rolling so the engine has something to overcome always
 - Persistence
