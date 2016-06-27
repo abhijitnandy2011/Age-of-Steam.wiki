@@ -11,3 +11,9 @@ There can be multiple tracks within a railway. There is an unique track for ever
 
 Not all segments of a track are loaded all the time. Only the segments occupied by the train are loaded and one extra segment before and after the trains first and last segment. This saves memory if the track is really huge. Also as the segments themselves are huge, its expected that not more than 2 or 3 segments will be ever in memory at any point of time.
 
+### A StraightSegment
+A straight segment represents a linear track segment in 3D space. It has a starting point, direction and length. It also has a starting and ending up-axis. These are for banking or twisting the train if needed as it travels along the line.
+
+### A CircularSegment
+A circular segment represents a track segment which is circular arc in 3D space.
+
