@@ -1,4 +1,4 @@
-* [Vision](https://github.com/synth2014/Age-of-Steam/wiki/Vision)
+* [Home](https://github.com/synth2014/Age-of-Steam/wiki)
 * [Road Map](https://github.com/synth2014/Age-of-Steam/wiki/Road-Map)
 * Design
     * Overview
