@@ -9,7 +9,7 @@ This game hopes to recreate this excitement for all users across all age groups 
 ### Recreation of Famous Engines, Tracks and Scenery
 Railways have a massive history of famous engines  iconic tracks and beautiful scenery from across the world. This game attempts to model these via 3D modeling as realistically as possible.
 
-### The current state of the game
+### The Current State of the Game
 Age of Steam is a WebGL simulation of steam engines. The simulation can be run on any browser as the engine is written in HTML and Javascript and uses the BabylonJS engine for creating the environment graphics and physics. The sheer accessibility of running a game on a browser from anywhere is one of the prime reasons we are working with WebGL.
 
 Age of Steam(AoS) is currently in alpha and is moving quickly towards a very basic playable release. It currently contains a simple track system containing a number of track segments. A train rolls on this track. Various experimental tracks are available though they can be set only through code currently. Tracks are made of straight and circular segments only.
