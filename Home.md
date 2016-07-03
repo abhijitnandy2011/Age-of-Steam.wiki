@@ -7,7 +7,7 @@ Trains are fascinating machines. Steam locomotives even more so. As kids we are 
 This game hopes to recreate this excitement for all users across all age groups and generations. Steam technology is largely a bygone era. But we try to keep the excitement and motivation and fun alive through this game.
 
 ### Recreation of Famous Engines, Tracks and Scenery
-Railways have a massive history of famous engines  iconic tracks and beautiful scenery. This game attempts to model these via 3D modeling as realistically as possible.
+Railways have a massive history of famous engines  iconic tracks and beautiful scenery from across the world. This game attempts to model these via 3D modeling as realistically as possible.
 
 ### The current state of the game
 Age of Steam is a WebGL simulation of steam engines. The simulation can be run on any browser as the engine is written in HTML and Javascript and uses the BabylonJS engine for creating the environment graphics and physics. The sheer accessibility of running a game on a browser from anywhere is one of the prime reasons we are working with WebGL.
