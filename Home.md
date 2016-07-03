@@ -1,4 +1,7 @@
 ### The Vision for Age of Steam
+
+![Glenfinnan Viaduct](http://inlingua-edinburgh.co.uk/wp-content/uploads/2015/06/Glenfinnan-Viaduct-is-a-railway-viaduct-on-the-West-Highland-Line.-It-is-the-longest-concrete-railway-bridge-in-Scotland.-by-Simone-A-Bertinotti-via-Flickr-1080x675.jpg)
+
 Trains are fascinating machines. Steam locomotives even more so. As kids we are fascinated by the giant engines that pull trains. A ride in one never fails to captivate and stimulate our imagination. Perhaps this whole transportation system that we have produced is so different from what many of us use on a regular basis for transport, that it never fails to make us wonder how it would be to actually drive a train. Steam engines by their inherently noisy, smoky and steamy nature are probably at the core of this idea. The picture of a huge steam engine pulling a train out of a station, all the while belching steam and smoke from all sides is an awesome spectacle of power and strength. The rhythmic sound of chug-chug never failed to make me want to drive a steam engine right away.
 
 This game hopes to recreate this excitement for all users across all age groups and generations. Steam technology is largely a bygone era. But we try to keep the excitement and motivation and fun alive through this game.
