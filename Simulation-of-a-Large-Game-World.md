@@ -12,6 +12,7 @@ To make this separation possible and manageable we have the concept of a SimBox 
 
 Therefore we need to calculate co-ordinates for each object within the SimBox that we need to render. These co-ordinates need to be BabylonJS co-ordinates of course and as close to the BabylonJS origin as possible.
 
+### Coordinate Calculation
 Lets call the GameWorld co-ordinates henceforth as GW co-ordinates for short.
 Let the Babylon co-ordinates be called as BJS co-ordinates.
 
